@@ -1,8 +1,10 @@
 /*@import url("https://fonts.googleapis.com/css?family=Lato:300,400,900"); */
 /*Tailwinds is Utility-First!*/
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: emerald --default;
+}
 
 /*NOTE: This should ONLY be for global CSS. Component/Page based CSS should be in CSS Modules or simply use Tailwind*/a
 
